@@ -1,0 +1,2 @@
+- Team members will make a clone of the dev branch.
+- They will work on their own branches and commit changes to the dev branch.
